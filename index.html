@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minemen Tier Tests</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0b0708;
+            color: #ffffff;
+            overflow-x: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Subtle Animated Background Pulse */
+        .bg-glow {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(219, 22, 47, 0.15) 0%, rgba(0,0,0,0) 70%);
+            z-index: 1;
+            animation: pulse 4s infinite alternate;
+        }
+
+        /* Main Container with Entry Animation */
+        .container {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding: 2rem;
+            max-width: 600px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1.2s ease-out forwards;
+        }
+
+        /* Avatar Styling */
+        .avatar-wrapper {
+            position: relative;
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 1.5rem;
+        }
+
+        .avatar {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 3px solid #db162f;
+            box-shadow: 0 0 20px rgba(219, 22, 47, 0.6);
+            background: #1a0f11;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #ffffff;
+            text-shadow: 0 0 10px rgba(255,255,255,0.8);
+        }
+
+        .status-dot {
+            position: absolute;
+            bottom: 5px;
+            right: 5px;
+            width: 24px;
+            height: 24px;
+            background-color: #23a55a;
+            border-radius: 50%;
+            border: 4px solid #0b0708;
+        }
+
+        /* Typography & Glows */
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        .owner-tag {
+            font-size: 1rem;
+            color: #a3a3a3;
+            margin-bottom: 1.5rem;
+        }
+
+        .owner-tag span {
+            color: #db162f;
+            font-weight: 600;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            line-height: 1.6;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Animated CTA Button */
+        .btn-discord {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+            background: linear-gradient(135deg, #db162f 0%, #910c1b 100%);
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(219, 22, 47, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-discord:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(219, 22, 47, 0.7);
+            background: linear-gradient(135deg, #ff1e39 0%, #b51225 100%);
+        }
+
+        .btn-discord:active {
+            transform: translateY(-1px);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+
+        .btn-store {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+            background: #2f2f2f;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+            transition: all 0.3s ease;
+        }
+
+        .btn-store:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.55);
+            background: #3f3f3f;
+        }
+
+        .btn-store:active {
+            transform: translateY(-1px);
+        }
+
+        /* Keyframe Animations */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0.6; transform: translate(-50%, -50%) scale(0.95); }
+            100% { opacity: 1; transform: translate(-50%, -50%) scale(1.05); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-glow"></div>
+
+    <div class="container">
+        <div class="avatar-wrapper">
+            <div class="avatar">MTT</div>
+            <div class="status-dot"></div>
+        </div>
+
+        <h1>Minemen Tier Tests</h1>
+        <div class="owner-tag">Owned by <span>4ty9</span></div>
+
+        <p class="tagline">
+            Join and get your skill tested. Join the server below to get started.
+        </p>
+
+        <div class="button-group">
+            <a href="https://discord.gg/BUP8enYUAM" target="_blank" class="btn-discord">
+                Join the Discord Server
+            </a>
+            <a href="store.html" class="btn-store">
+                Store Page
+            </a>
+        </div>
+    </div>
+
+</body>
+</html
